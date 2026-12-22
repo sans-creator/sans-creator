@@ -1,4 +1,4 @@
-<h1 align="center">Namaste...Main hoon <a href="https://github.com/sans-creator">Sanskar Jaiswal</a></h1>
+<h1 align="center"><a href="https://github.com/sans-creator">Sanskar Jaiswal</a></h1>
 
 ---
 
