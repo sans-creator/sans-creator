@@ -1,84 +1,65 @@
-::: {align="center"}
-# Hi, I'm Sanskar Jaiswal 👋
+<h1 align="center">Namaste...Main hoon <a href="https://github.com/sans-creator">Sanskar Jaiswal</a></h1>
 
-### Developer \| Full-Stack Development \| AI & Machine Learning
+---
 
-I enjoy building practical applications and exploring how software,
-data, and AI can solve real-world problems.
+```markdown
+$ whoami
 
-[![GitHub](https://img.shields.io/badge/GitHub-sans--creator-181717?style=for-the-badge&logo=github)](https://github.com/sans-creator)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sanskar-jaiswal-b49a90352/)
-:::
+> Sanskar Jaiswal
+> Full-Stack Developer
+> Building things that actually work, i.e., useful, fast & a little bit fun.
 
-------------------------------------------------------------------------
+$ cat /bio.txt
 
-## 👨‍💻 About Me
+> 🛠️ I learn by building, then breaking, then building again.
+> 🤖 Currently deep into AI agents & applied ML.
+> 🎯 Goal: ship products people open every day, not just once.
 
--   I build web applications and experiment with AI/ML projects.
--   I have worked on projects involving frontend development, APIs,
-    databases, and machine learning.
--   I enjoy learning by building, testing ideas, and improving projects.
--   I'm interested in collaborating on useful software and creative
-    technical projects.
+$ ls /tech-stack
 
-## 🛠️ Technologies & Tools
+> languages/
+> JavaScript.js TypeScript.ts Python.py C++.cpp SQL
 
-**Languages** - Python - C++ - JavaScript - HTML & CSS
+> frontend/
+> React.js Next.js Vue.js Tailwind.css _Vite_
 
-**Frameworks, Libraries & Platforms** - React - Flask - TensorFlow /
-Keras - OpenCV - Node.js - Supabase - MongoDB
+> backend/
+> Node.js Express.js REST API MongoDB PostgreSQL
+> Supabase Flask
 
-**Areas I Explore** - Full-Stack Web Development - Machine Learning &
-Deep Learning - REST APIs - Data Analysis - Data Structures & Algorithms
+> ai-ml/
+> TensorFlow Keras OpenCV scikit-learn Streamlit
 
-## 🚀 Featured Projects
+> tools/
+> Git.sh Docker VSCode.exe Vercel SonarCloud
 
-  --------------------------------------------------------------------------------------------------------
-  Project                                                  Description             Tech
-  -------------------------------------------------------- ----------------------- -----------------------
-  [Self-Driving                                            A simulated             Python, TensorFlow,
-  Car](https://github.com/sans-creator/SelfDrvingCar)      self-driving car using  OpenCV, Flask
-                                                           behavioral cloning and  
-                                                           an NVIDIA-style CNN to  
-                                                           predict steering angles 
-                                                           from road images.       
+$ ls /socials
 
-  [MindfulAI](https://github.com/sans-creator/mindfulai)   A hackathon project     HTML, CSS, JavaScript,
-                                                           exploring an AI-powered Python
-                                                           well-being chatbot,     
-                                                           assessments, mood       
-                                                           tracking, and guided    
-                                                           resources.              
+> 💼 LinkedIn
+> [https://linkedin.com/in/sanskar-jaiswal-b49a90352](https://www.linkedin.com/in/sanskar-jaiswal-b49a90352/) # say hi
 
-  [Netflix Clone](https://github.com/sans-creator/Netflix) A Netflix-inspired web  React, CSS, Supabase
-                                                           application with React  
-                                                           and Supabase            
-                                                           authentication.         
+> 🐙 GitHub
+> [https://github.com/sans-creator](https://github.com/sans-creator) # most active
+```
 
-  [Text to                                                 A project exploring     Python
-  Image](https://github.com/sans-creator/txt_to_img)       text-to-image           
-                                                           generation.             
+<p align="left">
+  <a href="https://www.linkedin.com/in/sanskar-jaiswal-b49a90352/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/sans-creator"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+</p>
 
-  [Play Store                                              Exploratory data        Jupyter Notebook
-  EDA](https://github.com/sans-creator/playstore-eda)      analysis of Play Store  
-                                                           data.                   
+---
 
-  --------------------------------------------------------------------------------------------------------
+<h2 align="center">Recent Builds... 🏗️</h2>
 
-## 📌 More Projects
+| Name                          | Tag line                                                                                                                        | Stack                           |                                      Live                                       |                        GitHub                         | Updated  |
+| ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------- | ------------------------------- | :-----------------------------------------------------------------------------: | :---------------------------------------------------: | :------: |
+| **AfterHangs** | Find people to go with: dandiya, concerts, football, chai runs, trips. Post a plan or join one. **8k+ visitors, 85+ signups.** | React, TypeScript, Node.js, PostgreSQL, Socket.io | [Live App](https://afterhangs.com) | Private | Oct 2026 |
+| **Dependency Night Shift**    | Overnight agent that upgrades dependencies, fixes Sonar issues and opens verified PRs while you sleep. Morning report included. | TypeScript, Node.js, SonarCloud |              [Report](https://sans-creator.github.io/nightshift/)               |  [Repo](https://github.com/sans-creator/nightshift)   | Dec 2026 |
+| **Promptify**                 | AI image generation platform: text prompt to visuals, with auth, credits and Razorpay payments.                                 | MERN, Vite, Tailwind            |                  [Live App](https://promptify-red.vercel.app/)                  |   [Repo](https://github.com/sans-creator/Promptify)   | Oct 2026 |
+| **Auditorium Booking**        | University event booking with real-time seat layouts and email confirmations.                                                   | MERN                            |                 [Live App](https://pbl-1-rwkp.vercel.app/login)                 |     [Repo](https://github.com/sans-creator/pbl-1)     | Feb 2026 |
+| **Peer Connect**              | Peer-to-peer video calling in the browser.                                                                                      | React, WebRTC, Socket.io        | [Live App](https://peer-connect-git-main-sanskars-projects-0b5376a4.vercel.app) | [Repo](https://github.com/sans-creator/peer_Connect)  | Aug 2025 |
+| **Self-Driving Car**          | CNN trained by behavioral cloning that steers a car in the Udacity simulator.                                                   | Python, TensorFlow, OpenCV      |                                       ---                                       | [Repo](https://github.com/sans-creator/SelfDrvingCar) | Jun 2025 |
 
-You can also explore my repositories on GitHub, including work related
-to: - Machine Learning - C++ and Data Structures & Algorithms - REST
-APIs - MERN-stack development - React and JavaScript projects
+---
 
-## 🤝 Connect With Me
-
--   **GitHub:** [@sans-creator](https://github.com/sans-creator)
--   **LinkedIn:** [Sanskar
-    Jaiswal](https://www.linkedin.com/in/sanskar-jaiswal-b49a90352/)
-
-------------------------------------------------------------------------
-
-::: {align="center"}
-*Thanks for visiting my profile! Feel free to explore my repositories.*
-:::
+<p align="center"><i>$ exit</i> &nbsp;·&nbsp; thanks for dropping by ✌️</p>
