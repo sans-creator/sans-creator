@@ -42,12 +42,7 @@ $ ls /socials
 > [https://github.com/sans-creator](https://github.com/sans-creator) # most active
 ```
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/sanskar-jaiswal-b49a90352/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://github.com/sans-creator"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-</p>
 
----
 
 <h2 align="center">Recent Builds... 🏗️</h2>
 
